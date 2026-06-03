@@ -10,3 +10,6 @@ aws_cf_deploy_anything_llm.json
 yarn.lock
 *.bak
 .idea
+server/.env.development.推荐配置.txt
+server/.env
+server/.env.development
